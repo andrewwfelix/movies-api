@@ -1,33 +1,3 @@
-# Environment
 .env
-.env.local
-.env.*.local
-
-# Credentials — never commit
-credentials.json
-service-account.json
-*-credentials.json
-*-service-account.json
-
-# Vercel
-.vercel/
-
-# Node
 node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Logs
-logs/
-*.log
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Editor
-.vscode/
-.idea/
-*.swp
-*.swo
+.vercel/

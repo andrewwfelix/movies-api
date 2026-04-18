@@ -1,0 +1,9 @@
+{
+  "functions": {
+    "api/**/*.js": { "memory": 512, "maxDuration": 30 }
+  },
+  "crons": [
+    { "path": "/api/gsc", "schedule": "0 6 * * *" },
+    { "path": "/api/docs-sync", "schedule": "0 7 * * 1" }
+  ]
+}

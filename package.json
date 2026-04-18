@@ -1,0 +1,9 @@
+{
+  "name": "ravens-api",
+  "version": "1.0.0",
+  "description": "RavensEdge AI LLC — Vercel API backend for BooksVersusMovies.com",
+  "private": true,
+  "dependencies": {
+    "@supabase/supabase-js": "^2.0.0"
+  }
+}
